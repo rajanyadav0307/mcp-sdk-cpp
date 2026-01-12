@@ -1,0 +1,9 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+find_dependency(nlohmann_json REQUIRED)
+find_dependency(httplib REQUIRED)
+find_dependency(nlohmann_json_schema_validator REQUIRED)
+
+include("${CMAKE_CURRENT_LIST_DIR}/mcpTargets.cmake")
